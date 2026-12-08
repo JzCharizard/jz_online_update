@@ -5,14 +5,14 @@
 
 set -Eeuo pipefail
 
-RELEASE_TAG="v1.2.15"
-PRODUCT_VERSION="v1.2.15"
-PACKAGE_NAME="jzzn-v1.2.15-update-linux-x86_64.7z"
+RELEASE_TAG="v1.2.16"
+PRODUCT_VERSION="v1.2.16"
+PACKAGE_NAME="jzzn-v1.2.16-update-linux-x86_64.7z"
 SHA_NAME="$PACKAGE_NAME.sha256"
 SIG_NAME="$PACKAGE_NAME.sig"
 RELEASE_BASE="https://github.com/JzCharizard/jz_online_update/releases/download/$RELEASE_TAG"
 DOWNLOAD_HOST="github.com"
-PACKAGE_SHA256="a3d76493f663486c3b390d8c986a5292822abe57c7a2896c7686b74c7c9c32c8"
+PACKAGE_SHA256="db4f7385b023570b17a5373e82a9117fa2fc082a36512bf2020d95e4577a0d93"
 SIGNING_KEY_FINGERPRINT="eda973d767d633f54fc31d892bdd7dacc8fdb64de160f0e349e953f93fb7376e"
 REQUIRED_PACKAGES="ca-certificates curl wget bash coreutils tar openssl p7zip-full postgresql-client iproute2 iputils-ping rsyslog logrotate util-linux procps"
 
